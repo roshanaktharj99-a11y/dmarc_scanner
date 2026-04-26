@@ -1,0 +1,5 @@
+flask==3.0.3
+dnspython==2.6.1
+pandas==2.2.2
+aiohttp==3.9.5
+asyncio==3.4.3
